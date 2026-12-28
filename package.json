@@ -1,0 +1,8 @@
+{
+  "name": "assistant-dax",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Assistant DAX statique ; les dépendances servent uniquement aux tests.",
+  "scripts": { "test": "node --test tests/ui.test.cjs" },
+  "devDependencies": { "jsdom": "26.1.0" }
+}
